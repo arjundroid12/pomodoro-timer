@@ -18,7 +18,10 @@
 
 ## 🚀 Live Demo
 
-🟢 https://arjundroid12.github.io/pomodoro-timer/
+| Host | URL | Notes |
+|------|-----|-------|
+| 🥇 Surge.sh | https://arjun-pomodoro.surge.sh | Bangalore edge — best for India |
+| 🥈 GitHub Pages | https://arjundroid12.github.io/pomodoro-timer/ | May be blocked by some Indian ISPs |
 
 ## 🛠️ Tech Stack
 
